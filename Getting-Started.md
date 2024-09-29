@@ -1,4 +1,6 @@
-### Important: For all the keybindings, view the keymaps file
+### Important: 
+For all the keybindings, view the keymaps file.
+
 keymaps.lua path: ~/.config/nvim/lua/nvimdev/core/keymaps.lua
 
 #### Some Initial Keybindings:
