@@ -1,1 +1,1 @@
-This is the [nvimDev wiki](https://github.com/prrockzed/nvimDev/wiki)
+This is the nvimDev Wiki. [Wiki Home](https://github.com/prrockzed/nvimDev/wiki)
