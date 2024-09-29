@@ -1,7 +1,3 @@
-# Welcome to the nvimDev wiki
-
-Hope you will enjoy the nvimDev experience.
-
-I am so eager to explain this project to you!
+Hope you enjoy the nvimDev experience.
 
 - [Getting Started](Getting-Started)
