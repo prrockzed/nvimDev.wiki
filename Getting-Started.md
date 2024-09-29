@@ -1,16 +1,16 @@
-### Important: 
+# Important: 
 For all the keybindings, view the keymaps file.
 
 keymaps.lua path: ~/.config/nvim/lua/nvimdev/core/keymaps.lua
 
-#### Some Initial Keybindings:
+# Some Initial Keybindings:
 
 - kj - [i] works as esc key
 - `<leader> + e` - [n] opens the file explorer
 - `<C-r>` - [v] used for replacing
 
 
-#### What does [n],[i],[v] etc. mean:
+## What does [n],[i],[v] etc. mean:
 - n - normal mode
 - i - insert mode
 - v - visual mode
